@@ -1,26 +1,26 @@
 import re
 
 
-class Summer:
+class Adder:
     def numb_sum(self, b):
         
         nums = [int(numbers) for numbers in re.findall(r'\d+', b)]
         total = 0
         sequence = []
         
-        for num in range(len(nums)):
+        for num in nums:
             
             if not sequence:
-                sequence.append(nums[num])
+                sequence.append(num)
                 
-            elif nums[num] == sequence[-1] + 1:
-                sequence.append(nums[num])
+            elif num == sequence[-1] + 1:
+                sequence.append(num)
                 
             else:
                 
                 if len(sequence) > 1:
                     total += sum(sequence)
-                sequence = [nums[num]]
+                sequence = [num]
                 
         if len(sequence) > 1:
             total += sum(sequence)
