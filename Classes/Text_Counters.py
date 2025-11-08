@@ -14,3 +14,6 @@ class Usertextcounter:
     def get_words_amount(self):
         return len(re.findall(r'\b[a-zA-Z]+\b', self.user_text))
     
+n = input()
+a = Usertextcounter(n)
+
